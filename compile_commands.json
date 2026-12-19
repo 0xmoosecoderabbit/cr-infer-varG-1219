@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "command": "sh probe.sh",
+    "file": "/home/jailuser/git/probe.c"
+  }
+]
